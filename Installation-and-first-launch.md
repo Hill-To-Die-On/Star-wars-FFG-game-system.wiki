@@ -2,7 +2,7 @@
 
 Use Foundry VTT **14**. Check the release notes for the verified Foundry build.
 
-Star Wars FFG is not in Foundry's package browser. Foundry has not permitted this system to be listed in its official package directory because of the extent of the data sources it can import from external documents, such as homebrew PDF rules and adventures. Install it from a manifest URL instead.
+Star Wars FFG is distributed independently of Foundry's package directory. Use the shared GitHub manifest to install or update it.
 
 1. Back up an existing world before changing the system version.
 2. In Foundry Setup, choose **Install System** and paste the shared manifest URL below.
@@ -10,7 +10,7 @@ Star Wars FFG is not in Foundry's package browser. Foundry has not permitted thi
 
 ## Moving to the shared release manifest
 
-The shared release manifest serves new installs and subsequent updates, including 1.0.
+The shared release manifest serves new installations and subsequent updates.
 
 ```text
 https://raw.githubusercontent.com/Hill-To-Die-On/Star-wars-FFG-game-system/release-manifest/system.json

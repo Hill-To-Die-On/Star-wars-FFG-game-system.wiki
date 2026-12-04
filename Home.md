@@ -4,7 +4,7 @@ A free, independent game system for **Edge of the Empire**, **Age of Rebellion**
 
 The **0.5.5 Beta release** introduces the [shared update channel](Installation-and-first-launch). The system is English only and requires Foundry **14**. See [Releases](https://github.com/Hill-To-Die-On/Star-wars-FFG-game-system/releases) for rollout status.
 
-**Not in Foundry's package browser:** Foundry has not permitted this system to be listed in its official package directory because of the extent of the data sources it can import from external documents, such as homebrew PDF rules and adventures. Install it with the latest release manifest instead; see [Install and launch](Installation-and-first-launch).
+Install Star Wars FFG through the [shared GitHub manifest](Installation-and-first-launch). The standalone system imports prepared JSON. The optional Director of Realms module reads GM-supplied adventure PDFs in Campaign Studio. See [Integrations and private content](Integrations-and-private-content).
 
 ## Start playing
 

@@ -6,11 +6,11 @@ Dice So Nice is optional. It animates the system's seven narrative dice while th
 
 ## Director of Realms
 
-DoR is optional; the system can be played with a human GM. DoR provides adventure-PDF import and AI-assisted campaign tooling. PDF import is not supplied by this system alone.
+Star Wars FFG supports human-GM play on its own. Use the system's prepared JSON imports for structured records, or add a [Foundry Journal PDF page](https://foundryvtt.com/article/journal/#pdf) to display a document at the table. Director of Realms (DoR) is optional. Its Campaign Studio can read an adventure PDF supplied by the GM and save extracted text and page references in the private Studio project.
 
 The integration exposes structured actor, dice and supported rules context. Unsupported mechanics must request a GM ruling. A successful native roll or source lookup does not establish that an entire AI-led campaign has passed acceptance. Full beginner and mixed-rule campaign validation remains open.
 
-Review provider configuration, costs and what private campaign material a provider may receive. Private source-note encryption and local storage do not automatically make every downstream AI request private.
+Reading a PDF in DoR makes no model request. AI analysis and AI-assisted play can send selected excerpts to the configured model. With a cloud model, the provider receives those excerpts. Studio exports can include saved source text. Check that your permissions cover the intended use, including model processing or sharing an export.
 
 ## Public integration API
 
@@ -22,7 +22,7 @@ In the 0.5.0 Beta release, exported default portraits regenerate on import. Cust
 
 ## Local libraries and source notes
 
-The system includes the creator-authorized reference catalogue. Private libraries are optional. Local imports can contain richer personal reference material, but they must remain within the table's lawful use and permission boundaries.
+The release includes the creator-authorized catalogue of structured records and book/page references. Source PDFs, scans, and copied rulebook or adventure prose are excluded from the release. A GM can add private reference material through a prepared library JSON.
 
 Export the GM source key before clearing browser data or moving to another browser. Keep that key private and backed up separately. Do not attach PDFs, scans, keys or extracted prose to public bug reports.
 
